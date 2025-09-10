@@ -97,10 +97,6 @@ Here’s how Luna works behind the scenes every time you speak or move:
 
 - **FastAPI**
 
-    Serves endpoints like:
-
-    NEED TO FILL THIS OUT STILL!!!!!!!!
-
     Connects the Swift frontend to the backend intelligence layer
 
 ## 4. Observability & Testing
